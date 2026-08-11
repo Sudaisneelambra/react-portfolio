@@ -122,6 +122,20 @@ header.scrolled { background: rgba(10, 11, 18, 0.72); backdrop-filter: blur(14px
 .bar .track { height: 8px; border-radius: 999px; background: rgba(255, 255, 255, 0.07); overflow: hidden; }
 .bar .fill { height: 100%; width: 0; border-radius: 999px; background: var(--grad); transition: width 1.2s cubic-bezier(0.22, 1, 0.36, 1); }
 
+/* EXPERIENCE & EDUCATION */
+.journey-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+.journey-title { display: flex; align-items: center; gap: 11px; font-size: 20px; margin-bottom: 26px; }
+.journey-title svg { color: var(--accent-2); }
+.timeline { position: relative; padding-left: 30px; }
+.timeline::before { content: ""; position: absolute; left: 7px; top: 6px; bottom: 6px; width: 2px; background: linear-gradient(var(--accent), var(--accent-2)); opacity: 0.5; }
+.tl-item { position: relative; padding-bottom: 28px; }
+.tl-item:last-child { padding-bottom: 0; }
+.tl-dot { position: absolute; left: -30px; top: 4px; width: 16px; height: 16px; border-radius: 50%; background: var(--grad); border: 3px solid var(--bg-2); box-shadow: 0 0 0 3px rgba(124, 92, 255, 0.25); }
+.tl-period { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: 0.4px; color: var(--accent-2); background: var(--grad-soft); border: 1px solid var(--border); padding: 4px 11px; border-radius: 999px; margin-bottom: 10px; }
+.tl-item h4 { font-family: "Sora", sans-serif; font-size: 17px; font-weight: 700; margin-bottom: 4px; }
+.tl-org { display: block; font-size: 14px; color: var(--text); font-weight: 500; margin-bottom: 8px; }
+.tl-item p { color: var(--muted); font-size: 14px; }
+
 /* SERVICES */
 .services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
 .service { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 32px 26px; transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease; }
@@ -209,6 +223,7 @@ footer { border-top: 1px solid var(--border); padding: 34px 0; margin-top: 40px;
   .about-grid { grid-template-columns: 1fr; gap: 32px; }
   .about-img { max-width: 380px; margin: 0 auto; }
   .about-info { max-width: 480px; }
+  .journey-grid { grid-template-columns: 1fr; gap: 44px; }
   .skills-grid { grid-template-columns: repeat(2, 1fr); }
   .services-grid { grid-template-columns: repeat(2, 1fr); }
   .projects-grid { grid-template-columns: repeat(2, 1fr); }

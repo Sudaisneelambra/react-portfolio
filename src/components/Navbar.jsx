@@ -5,6 +5,7 @@ import { PROFILE } from "../data.js";
 const LINKS = [
   ["home", "Home"],
   ["about", "About"],
+  ["experience", "Experience"],
   ["skills", "Skills"],
   ["services", "Services"],
   ["projects", "Projects"],

@@ -66,6 +66,41 @@ export const SKILLS = [
   },
 ];
 
+export const EXPERIENCE = [
+  {
+    role: "Software Developer",
+    company: "PAZL INFOLYE",
+    location: "Chennai",
+    period: "Nov 2024 — Aug 2026",
+    text: "Developing and maintaining web applications end to end — building features across the front-end and back-end, integrating APIs and collaborating with the team to ship reliable, high-quality software.",
+  },
+  {
+    role: "Full-Stack Developer",
+    company: "LEVEL X",
+    location: "Calicut",
+    period: "Jul 2023 — Oct 2024",
+    text: "Built responsive web applications from front-end interfaces to back-end services, delivering client-ready features and contributing across the full development stack.",
+  },
+];
+
+export const EDUCATION = [
+  {
+    degree: "B.Com — Computer Application",
+    org: "Calicut University",
+    period: "2019 — 2022",
+  },
+  {
+    degree: "Higher Secondary (Plus Two)",
+    org: "",
+    period: "2017 — 2019",
+  },
+  {
+    degree: "SSLC (10th Standard)",
+    org: "",
+    period: "2017",
+  },
+];
+
 export const SERVICES = [
   { icon: "design", title: "Web Design", text: "Visually appealing, intuitive layouts and interfaces that feel great to use." },
   { icon: "app", title: "Web Applications", text: "Interactive, scalable web apps built with modern frameworks and clean architecture." },
