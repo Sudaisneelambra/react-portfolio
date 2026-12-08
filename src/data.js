@@ -26,7 +26,7 @@ export const PROFILE = {
 
 export const STATS = [
   { target: 10, suffix: "+", label: "Projects Completed" },
-  { target: 2, suffix: "+", label: "Years of Experience" },
+  { target: 3, suffix: "+", label: "Years of Experience" },
   { target: 12, suffix: "+", label: "Technologies Used" },
 ];
 
