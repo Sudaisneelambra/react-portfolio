@@ -31,7 +31,7 @@ export default function About() {
             <li><b>DOB:</b> <span>{PROFILE.dob}</span></li>
             <li><b>Email:</b> <span>{PROFILE.email}</span></li>
             <li><b>Phone:</b> <span>{PROFILE.phone}</span></li>
-            <li><b>Location:</b> <span>Malappuram, Kerala</span></li>
+            <li><b>Location:</b> <span>Dammam, Saudi Arabia</span></li>
             <li><b>Freelance:</b> <span>Available</span></li>
           </ul>
           <div className="chips">
